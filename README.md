@@ -1,4 +1,4 @@
-NoGhostBlock (Fabric)
+git add .NoGhostBlock (Fabric)
 NoGhostBlock is a lightweight, client-side utility mod designed to eliminate one of the most frustrating issues in multiplayer Minecraft: "ghost blocks."
 
 🛠 What problem does this solve?
